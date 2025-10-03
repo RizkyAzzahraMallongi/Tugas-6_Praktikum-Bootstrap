@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Buku Tamu</title>
+  <!-- Bootstrap CSS -->
+
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container mt-5">
+    <div class="card shadow p-4">
+      <h2 class="mb-4">Form Buku Tamu</h2>
+      <form>
+        
+        <!-- Nama Lengkap -->
+        <div class="mb-3">
+          <label class="form-label">Nama Lengkap</label>
+          <input type="text" name="nama_lengkap" class="form-control" placeholder="Masukkan nama lengkap">
+        </div>
+
+        <!-- Jenis Kelamin -->
+        <div class="mb-3">
+          <label class="form-label">Jenis Kelamin</label><br>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="jenis_kelamin" value="L" checked>
+            <label class="form-check-label">Laki-laki</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="jenis_kelamin" value="P">
+            <label class="form-check-label">Perempuan</label>
+          </div>
+        </div>
+
+        <!-- Alamat -->
+        <div class="mb-3">
+          <label class="form-label">Alamat Tinggal</label>
+          <input type="text" name="alamat" class="form-control" placeholder="Masukkan alamat">
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" name="email" class="form-control" placeholder="contoh@email.com">
+        </div>
+
+        <!-- Hobi / Sosial Media -->
+        <div class="mb-3">
+          <label class="form-label">Hobi dan Sosial Media</label><br>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="facebook" value="Ya" checked>
+            <label class="form-check-label">Facebook</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="twitter" value="Ya">
+            <label class="form-check-label">Twitter</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="instagram" value="Ya">
+            <label class="form-check-label">Instagram</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="path" value="Ya">
+            <label class="form-check-label">Path</label>
+          </div>
+        </div>
+
+        <!-- Mengetahui web ini dari -->
+        <div class="mb-3">
+          <label class="form-label">Mengetahui web ini dari</label>
+          <select name="info" class="form-select">
+            <option selected disabled>-- Pilih --</option>
+            <option value="web">Web</option>
+            <option value="surat kabar">Surat Kabar</option>
+            <option value="teman kerabat">Teman/Kerabat</option>
+            <option value="browsing internet">Browsing Internet</option>
+          </select>
+        </div>
+
+        <!-- Pesan -->
+        <div class="mb-3">
+          <label class="form-label">Pesan</label>
+          <textarea name="pesan" class="form-control" rows="3" placeholder="Tulis pesan..."></textarea>
+        </div>
+
+        <!-- Tombol Kirim -->
+        <button type="submit" class="btn btn-primary">Kirim</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
